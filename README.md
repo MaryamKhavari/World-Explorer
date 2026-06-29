@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # World Explorer
 
 World Explorer is a Next.js project that allows users to explore countries around the world.
@@ -104,3 +105,6 @@ Then open http://localhost:3000.
 npm run build
 npm run start
 ```
+=======
+# World-Explorer
+>>>>>>> 4bda3ec5d1da1f8c029651168852a84456f07f59
